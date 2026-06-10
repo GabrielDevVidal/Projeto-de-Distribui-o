@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+message SensorData {
+  string sensor_id = 1;
+  string type = 2;
+  float value = 3;
+}
+
+message ClientCommand {
+  string command = 1;
+}
+
+message GatewayResponse {
+  string message = 1;
+}
+
+message TrafficLightCommand {
+  string command = 1;
+}
+
+message TrafficLightState {
+  string device_id = 1;
+  string state = 2;
+  string status = 3;
+}
+
+message DiscoveryMessage {
+  string device_id = 1;
+  string device_type = 2;
+  string ip = 3;
+  int32 port = 4;
+  string status = 5;
+}
+message AirConditionerCommand {
+  string command = 1;
+}
+
+message AirConditionerState {
+  string device_id = 1;
+  string status = 2;
+  int32 temperature = 3;
+}
